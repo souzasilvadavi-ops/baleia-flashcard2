@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flashcard - Baleia</title>
+
+<style>
+*{
+    margin:0;
+        padding:0;
+            box-sizing:border-box;
+                font-family:Arial, Helvetica, sans-serif;
+                }
+
+                body{
+                    background:linear-gradient(135deg,#0f4c81,#2193b0);
+                        display:flex;
+                            justify-content:center;
+                                align-items:center;
+                                    height:100vh;
+                                    }
+
+                                    .card{
+                                        width:320px;
+                                            height:220px;
+                                                perspective:1000px;
+                                                }
+
+                                                .card input{
+                                                    display:none;
+                                                    }
+
+                                                    .card-inner{
+                                                        width:100%;
+                                                            height:100%;
+                                                                position:relative;
+                                                                    transition:transform .8s;
+                                                                        transform-style:preserve-3d;
+                                                                            cursor:pointer;
+                                                                            }
+
+                                                                            .card input:checked + .card-inner{
+                                                                                transform:rotateY(180deg);
+                                                                                }
+
+                                                                                .face{
+                                                                                    position:absolute;
+                                                                                        width:100%;
+                                                                                            height:100%;
+                                                                                                border-radius:20px;
+                                                                                                    display:flex;
+                                                                                                        flex-direction:column;
+                                                                                                            justify-content:center;
+                                                                                                                align-items:center;
+                                                                                                                    padding:20px;
+                                                                                                                        backface-visibility:hidden;
+                                                                                                                            box-shadow:0 10px 25px rgba(0,0,0,.3);
+                                                                                                                            }
+
+                                                                                                                            .front{
+                                                                                                                                background:white;
+                                                                                                                                }
+
+                                                                                                                                .back{
+                                                                                                                                    background:#00b4d8;
+                                                                                                                                        color:white;
+                                                                                                                                            transform:rotateY(180deg);
+                                                                                                                                            }
+
+                                                                                                                                            h2{
+                                                                                                                                                margin-bottom:15px;
+                                                                                                                                                    text-align:center;
+                                                                                                                                                    }
+
+                                                                                                                                                    p{
+                                                                                                                                                        text-align:center;
+                                                                                                                                                            line-height:1.5;
+                                                                                                                                                            }
+
+                                                                                                                                                            span{
+                                                                                                                                                                margin-top:20px;
+                                                                                                                                                                    color:#666;
+                                                                                                                                                                        font-size:14px;
+                                                                                                                                                                        }
+                                                                                                                                                                        </style>
+                                                                                                                                                                        </head>
+
+                                                                                                                                                                        <body>
+
+                                                                                                                                                                        <label class="card">
+                                                                                                                                                                        <input type="checkbox">
+
+                                                                                                                                                                        <div class="card-inner">
+
+                                                                                                                                                                        <div class="face front">
+                                                                                                                                                                        <h2>🐋 Verdadeiro ou Falso?</h2>
+                                                                                                                                                                        <p>
+                                                                                                                                                                        As baleias são peixes e respiram debaixo da água usando brânquias.
+                                                                                                                                                                        </p>
+
+                                                                                                                                                                        <span>Toque para virar</span>
+                                                                                                                                                                        </div>
+
+                                                                                                                                                                        <div class="face back">
+                                                                                                                                                                        <h2>❌ FALSO</h2>
+
+                                                                                                                                                                        <p>
+                                                                                                                                                                        As baleias são mamíferos. Elas respiram ar pelos pulmões através do espiráculo localizado no topo da cabeça e precisam subir à superfície para respirar.
+                                                                                                                                                                        </p>
+
+                                                                                                                                                                        <span>Toque para voltar</span>
+                                                                                                                                                                        </div>
+
+                                                                                                                                                                        </div>
+                                                                                                                                                                        </label>
+
+                                                                                                                                                                        </body>
+                                                                                                                                                                        </html>
